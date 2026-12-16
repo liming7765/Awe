@@ -1,0 +1,47 @@
+{
+    "##": [
+        "Lacks a mechanism for autoupdate hash checking. Excavator will download the full file to compute hash.",
+        "Alternative homepage (may be unstable): http://pyonkichi.g1.xrea.com/en/claunch.html"
+    ],
+    "version": "4.10",
+    "description": "CLaunch: a skin-customizable button-based program launcher",
+    "homepage": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/claunch.html",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl64_410.zip",
+            "hash": "efd8693cb262c408fd1b921c1bfa3c969335831eb677261abc7db902cee8a80b"
+        },
+        "32bit": {
+            "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl410.zip",
+            "hash": "281fe07d4ede34125112b74d716425a81b99687a9edc62d9b104157a7cb84ebb"
+        }
+    },
+    "extract_dir": "",
+    "bin": "CLaunch.exe",
+    "shortcuts": [
+        [
+            "CLaunch.exe",
+            "CLaunch"
+        ]
+    ],
+    "persist": [
+        "Data",
+        "Plugins",
+        "Skins"
+    ],
+    "checkver": {
+        "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/claunch.html",
+        "regex": "CLaunch Ver. ([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl64_$cleanVersion.zip"
+            },
+            "32bit": {
+                "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl$cleanVersion.exe#/dl.7z"
+            }
+        }
+    }
+}

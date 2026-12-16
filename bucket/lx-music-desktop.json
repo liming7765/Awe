@@ -1,0 +1,36 @@
+{
+    "version": "2.12.7",
+    "description": "An electron-based music software (LX Music Desktop)",
+    "homepage": "https://github.com/lyswhut/lx-music-desktop",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_x64-green.7z",
+            "hash": "f21c3a840b80433845995c4878d0966db2de6198b49229cc86f29f15c761b04b"
+        }
+    },
+    "pre_install": "if (!(Test-Path \"$dir\\portable\")) { New-Item \"$dir\\portable\" -ItemType Directory | Out-Null }",
+    "post_install": "Remove-Item \"$dir\\portable.original\" -Force -ErrorAction SilentlyContinue",
+    "bin": "lx-music-desktop.exe",
+    "shortcuts": [
+        [
+            "lx-music-desktop.exe",
+            "LX Music"
+        ]
+    ],
+    "persist": [
+        "portable",
+        "Music"
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/lyswhut/lx-music-desktop/releases/latest",
+        "regex": "v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v$version/lx-music-desktop-v$version-win_x64-green.7z"
+            }
+        }
+    }
+}

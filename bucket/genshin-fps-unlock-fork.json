@@ -1,0 +1,38 @@
+{
+    "version": "2.9.4",
+    "description": "An FPS unlocker for Genshin Impact and Honkai: Star Rail (Requires Admin).",
+    "homepage": "https://github.com/winTEuser/Genshin_StarRail_fps_unlocker",
+    "license": "MIT",
+    "notes": [
+        "This tool modifies game memory to unlock FPS.",
+        "You MUST run this tool as Administrator (sudo unlocker).",
+        "The executable has been renamed to 'unlocker.exe' for convenience.",
+        "Config file 'hoyofps_config.ini' is persisted."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/winTEuser/Genshin_StarRail_fps_unlocker/releases/download/v2.9.4/Unlocker_294.exe#/unlocker.exe",
+            "hash": "c92d8f4e26885fa3184a8d3b46cdee762c3f2d53c28da30c8896b02f9751f8bb"
+        }
+    },
+    "pre_install": "if (!(Test-Path \"$persist_dir\\hoyofps_config.ini\")) { Add-Content \"$dir\\hoyofps_config.ini\" '{}' -Encoding utf8 }",
+    "persist": "hoyofps_config.ini",
+    "bin": "unlocker.exe",
+    "shortcuts": [
+        [
+            "unlocker.exe",
+            "Genshin & StarRail FPS Unlocker"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/winTEuser/Genshin_StarRail_fps_unlocker",
+        "regex": "v(?<version>[\\d.]+)/(?<filename>Unlocker_.*\\.exe)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/winTEuser/Genshin_StarRail_fps_unlocker/releases/download/v$version/$matchFilename#/unlocker.exe"
+            }
+        }
+    }
+}

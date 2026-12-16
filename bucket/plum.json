@@ -1,0 +1,12 @@
+{
+  "version": "2024.04.17.4c28f11",
+  "description": "Plum (Rime 配置工具)",
+  "homepage": "https://github.com/rime/plum",
+  "license": "LGPL-3.0-or-later",
+  "url": "https://github.com/rime/plum/archive/4c28f11f451facef809b380502874a48ba964ddb.zip",
+  "hash": "6b6098f9fedf7c6e8993c9a6710cfbddb5bbb91ec9024ea1caaa8a9bb94d46fa",
+  "extract_dir": "plum-4c28f11f451facef809b380502874a48ba964ddb",
+  "bin": "rime-install.bat",
+  "depends": "git",
+  "persist": "package"
+}
