@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "liming7765/Awee:main"
+    [String]$upstream = "liming7765/Awe:master"
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }

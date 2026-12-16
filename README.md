@@ -1,42 +1,28 @@
-# Scoop Bucket Template
+# Awe
 
-<!-- Uncomment the following line after replacing placeholders -->
-<!-- [![Tests](https://github.com/<username>/<bucketname>/actions/workflows/ci.yml/badge.svg)](https://github.com/<username>/<bucketname>/actions/workflows/ci.yml) [![Excavator](https://github.com/<username>/<bucketname>/actions/workflows/excavator.yml/badge.svg)](https://github.com/<username>/<bucketname>/actions/workflows/excavator.yml) -->
+[![CI](https://github.com/liming7765/Awe/actions/workflows/ci.yml/badge.svg)](https://github.com/liming7765/Awe/actions/workflows/ci.yml)
+[![Excavator](https://github.com/liming7765/Awe/actions/workflows/excavator.yml/badge.svg)](https://github.com/liming7765/Awe/actions/workflows/excavator.yml)
 
-Template bucket for [Scoop](https://scoop.sh), the Windows command-line installer.
+Awe 是一个个人维护的 [Scoop](https://scoop.sh/) 软件源。
 
-## How do I use this template?
+## 使用方法
 
-1. Generate your own copy of this repository with the "Use this template"
-   button.
-2. Allow all GitHub Actions:
-   - Navigate to `Settings` - `Actions` - `General` - `Actions permissions`.
-   - Select `Allow all actions and reusable workflows`.
-   - Then `Save`.
-3. Allow writing to the repository from within GitHub Actions:
-   - Navigate to `Settings` - `Actions` - `General` - `Workflow permissions`.
-   - Select `Read and write permissions`.
-   - Then `Save`.
-4. Document the bucket in `README.md`.
-5. Replace the placeholder repository string in `bin/auto-pr.ps1`.
-6. Create new manifests by copying `bucket/app-name.json.template` to
-   `bucket/<app-name>.json`.
-7. Commit and push changes.
-8. If you'd like your bucket to be indexed on `https://scoop.sh`, add the
-   topic `scoop-bucket` to your repository.
+在 PowerShell 中添加软件源并安装 QuickView。
 
-## How do I install these manifests?
+~~~powershell
+scoop bucket add Awe https://github.com/liming7765/Awe.git
+scoop install Awe/quickview
+~~~
 
-After manifests have been committed and pushed, run the following:
+已添加 Awe 的用户可以直接查看[软件清单](https://github.com/liming7765/Awe/tree/master/bucket)，用不含 `.json` 后缀的文件名安装软件。
 
-```pwsh
-scoop bucket add <bucketname> https://github.com/<username>/<bucketname>
-scoop install <bucketname>/<manifestname>
-```
+## 维护清单
 
-## How do I contribute new manifests?
+在仓库根目录检查指定软件的上游版本。加上 `-Update` 会更新本地清单的版本、下载链接和哈希。
 
-To make a new manifest contribution, please read the [Contributing
-Guide](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.md)
-and [App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests)
-wiki page.
+~~~powershell
+.\bin\checkver.ps1 quickview
+.\bin\checkver.ps1 quickview -Update
+~~~
+
+提交前请核对各架构的下载文件和解压目录。清单字段见 [Scoop App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests)。
