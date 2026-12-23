@@ -1,12 +1,12 @@
 {
-    "version": "0.5.1",
+    "version": "0.5.2",
     "description": "Browser automation CLI and MCP server for AI agents.",
     "homepage": "https://github.com/anomalyco/browse",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://anoma.ly/release/browse/files/cbae30a806677d28acf0b61d07b611cd643ea57873cbc87242b1518e277e30d6/opencode-browse-windows-x64-baseline-0.5.1.tgz",
-            "hash": "cbae30a806677d28acf0b61d07b611cd643ea57873cbc87242b1518e277e30d6"
+            "url": "https://anoma.ly/release/browse/files/3e20bbeca95a6d2b5c94d09ae52f09d77696acc850dcae755763722ab5037e81/opencode-browse-windows-x64-baseline-0.5.2.tgz",
+            "hash": "3e20bbeca95a6d2b5c94d09ae52f09d77696acc850dcae755763722ab5037e81"
         }
     },
     "extract_dir": "package\\bin",
