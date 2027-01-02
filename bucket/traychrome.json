@@ -34,7 +34,7 @@
         "}"
     ],
     "checkver": {
-        "github": "cornradio/tray-chrome"
+        "github": "https://github.com/cornradio/tray-chrome"
     },
     "autoupdate": {
         "url": "https://github.com/cornradio/tray-chrome/releases/download/v$version/TrayChrome.exe"
