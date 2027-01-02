@@ -1,0 +1,30 @@
+{
+    "version": "0.12.1",
+    "description": "Local-first, open-source ebook reader with Focus Mode, STEM toolkit, and WebDAV sync",
+    "homepage": "https://tortotech.github.io/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TortoTech/torto/releases/download/v0.12.1/Torto-0.12.1-windows-x86_64-portable.zip",
+            "hash": "5a47c7926f7d37ad437a08d60ff1af42066d1c0fa8d80b919df9b9c9489c4d80"
+        }
+    },
+    "bin": "torto.exe",
+    "shortcuts": [
+        [
+            "torto.exe",
+            "Torto"
+        ]
+    ],
+    "persist": "Data",
+    "checkver": {
+        "github": "https://github.com/TortoTech/torto"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/TortoTech/torto/releases/download/v$version/Torto-$version-windows-x86_64-portable.zip"
+            }
+        }
+    }
+}
