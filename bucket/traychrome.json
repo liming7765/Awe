@@ -1,10 +1,10 @@
 {
-    "version": "1.5",
+    "version": "3.3.0",
     "description": "Minimize Chrome (and other windows) to the system tray using a hotkey (Boss Key).",
     "homepage": "https://github.com/cornradio/tray-chrome",
     "license": "Unknown",
-    "url": "https://github.com/cornradio/tray-chrome/releases/download/v1.5/TrayChrome.exe",
-    "hash": "c799f424da642f61e5e14e9036440cca9340673205c603e1e4220bc180197c92",
+    "url": "https://github.com/cornradio/tray-chrome/releases/download/v3.3.0/TrayChrome.exe",
+    "hash": "fc968612d9a89f76fed92da49c97a6eb08eb4715f63ee0126262454ab3ff0fe0",
     "bin": "TrayChrome.exe",
     "shortcuts": [
         [

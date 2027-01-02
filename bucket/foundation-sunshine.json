@@ -1,5 +1,5 @@
 {
-    "version": "2026.0108",
+    "version": "2026.1202",
     "description": "A Gamestream host for Moonlight (Foundation Sunshine Edition)",
     "homepage": "https://github.com/AlkaidLab/foundation-sunshine",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qiin2333/foundation-sunshine/releases/download/v2026.108.162134.%E6%9D%82%E9%B1%BC/Sunshine.v2026.0108.WindowsPortable.zip",
-            "hash": "8f718ec4e53ea13d9995c8fa2dfceb22c9b222bae00ebe0d2e8933d253a706cd"
+            "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1202.61647.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1202.Portable-x64.zip",
+            "hash": "3213241ffac0404e175babf41fca24ad18be1120c9998a44a24f242cc08e3c88"
         }
     },
     "extract_dir": "Sunshine",
@@ -23,15 +23,18 @@
     "shortcuts": [
         [
             "sunshine.exe",
-            "foundation-Sunshine"
+            "Foundation Sunshine"
         ]
     ],
     "persist": "config",
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/AlkaidLab/foundation-sunshine/releases/latest",
+        "regex": "Sunshine\\.v(?<version>[\\d.]+)\\.Portable-x64\\.zip"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v$matchTag/Sunshine.v$version.WindowsPortable.zip"
+                "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/latest/download/Sunshine.v$version.Portable-x64.zip"
             }
         }
     }

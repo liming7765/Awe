@@ -1,0 +1,36 @@
+{
+    "version": "26.11.3",
+    "description": "GoldenDict-ng is an advanced dictionary lookup program, supporting many formats.",
+    "homepage": "https://github.com/xiaoyifang/goldendict-ng",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xiaoyifang/goldendict-ng/releases/download/v26.11.3/GoldenDict-ng-26.11.3-Qt6.12.0-Windows.7z",
+            "hash": "fb747a6b5e2b041e1e40c1bd052fa1d28ab17ae137b222f5f550bf06f27b0d68"
+        }
+    },
+    "extract_dir": "GoldenDict-ng-26.11.3-Qt6.12.0",
+    "bin": "goldendict.exe",
+    "shortcuts": [
+        [
+            "goldendict.exe",
+            "GoldenDict-ng"
+        ]
+    ],
+    "persist": [
+        "portable",
+        "content"
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/xiaoyifang/goldendict-ng/releases/latest",
+        "regex": "GoldenDict-ng-(?<version>[\\d.]+)-Qt(?<qt>[\\d.]+)-Windows\\.7z"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xiaoyifang/goldendict-ng/releases/latest/download/GoldenDict-ng-$version-Qt$matchQt-Windows.7z"
+            }
+        },
+        "extract_dir": "GoldenDict-ng-$version-Qt$matchQt"
+    }
+}

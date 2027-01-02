@@ -1,5 +1,5 @@
 {
-    "version": "X3.2.0",
+    "version": "4.0",
     "description": "A free Desktop Mate alternative with a lightweight interface and custom VRM support, though with more features.",
     "homepage": "https://github.com/shinyflvre/Mate-Engine",
     "license": {
@@ -8,8 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/Public-Release-X3.2.0/Public.Release.X3.2.0.zip",
-            "hash": "2a22db853d411146e05228583e1045eb2fe42e1f4dee90a8f78a28eb0eedf8fe"
+            "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/MateEngine-Legacy/MateEngine.Legacy.4.0.zip",
+            "hash": "a8e38956e5aaf91fe67bf19271fce4e89de891e8d0ed099cfba3e06423ae0b20",
+            "extract_dir": "MateEngine Legacy 4.0"
         }
     },
     "shortcuts": [
@@ -63,16 +64,18 @@
         "Mate Engine has been configured to be portable.",
         "Settings are stored in: '$persist_dir\\config'",
         "Model backups (*.gguf) are stored in: '$persist_dir\\backup'",
+        "This is the final Legacy release; upstream development has moved to Steam (MateEngine 2).",
         "Run 'scoop uninstall -p mate-engine' to remove all data."
     ],
     "checkver": {
-        "url": "https://github.com/shinyflvre/Mate-Engine/releases.atom",
-        "regex": "Repository/\\d+/Public-Release-(.+?)<"
+        "url": "https://api.github.com/repos/shinyflvre/Mate-Engine/releases/latest",
+        "regex": "MateEngine\\.Legacy\\.(?<version>[\\d.]+)\\.zip"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/shinyflvre/Mate-Engine/releases/download/Public-Release-$version/Public.Release.$version.zip"
+                "url": "https://github.com/shinyflvre/Mate-Engine/releases/latest/download/MateEngine.Legacy.$version.zip",
+                "extract_dir": "MateEngine Legacy $version"
             }
         }
     }

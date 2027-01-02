@@ -1,12 +1,12 @@
 {
-    "version": "2.2.1",
+    "version": "2.2.2-pre3",
     "description": "A third-party Bilibili client built with Flutter.",
     "homepage": "https://github.com/bggRGjQaUbCoE/PiliPlus",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_windows_2.2.1%2B5655_x64_portable.zip",
-            "hash": "691913799339c6935ecb86910843feb417cda213d5be23ad0e9841eb2e67de06"
+            "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_windows_2.2.2%2B5765_x64_portable.zip",
+            "hash": "41bd7f2b9b43e88e7022cfa11c6e47885919e3b4661161ea44dfb7c33e55f2b2"
         }
     },
     "extract_dir": "PiliPlus-Win",
@@ -18,7 +18,7 @@
     ],
     "checkver": {
         "url": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/releases/latest",
-        "regex": "/download/([\\d.]+)/(?<asset>PiliPlus_windows_[\\d.]+(?:%2B|\\+)\\d+_x64_portable\\.zip)"
+        "regex": "download/(?<version>[^/]+)/(?<asset>PiliPlus_windows_[^\\\"]+_x64_portable\\.zip)"
     },
     "autoupdate": {
         "architecture": {

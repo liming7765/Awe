@@ -3,21 +3,20 @@
         "Lacks a mechanism for autoupdate hash checking. Excavator will download the full file to compute hash.",
         "Alternative homepage (may be unstable): http://pyonkichi.g1.xrea.com/en/claunch.html"
     ],
-    "version": "4.10",
+    "version": "4.26",
     "description": "CLaunch: a skin-customizable button-based program launcher",
     "homepage": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/claunch.html",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl64_410.zip",
-            "hash": "efd8693cb262c408fd1b921c1bfa3c969335831eb677261abc7db902cee8a80b"
+            "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/CLaunch_4.26_x64.zip",
+            "hash": "a2a5433c7c6a4789f2f168187461879f442a58787c4b050720a1bc8554307a1f"
         },
         "32bit": {
-            "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl410.zip",
-            "hash": "281fe07d4ede34125112b74d716425a81b99687a9edc62d9b104157a7cb84ebb"
+            "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/CLaunch_4.26_x86.zip",
+            "hash": "e38a80b47a590fbbc0aaf456618923b2c22f788ba01ec89f11bbec66997da4d9"
         }
     },
-    "extract_dir": "",
     "bin": "CLaunch.exe",
     "shortcuts": [
         [
@@ -32,15 +31,15 @@
     ],
     "checkver": {
         "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/claunch.html",
-        "regex": "CLaunch Ver. ([\\d.]+)"
+        "regex": "CLaunch Ver\\. ([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl64_$cleanVersion.zip"
+                "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/CLaunch_$version_x64.zip"
             },
             "32bit": {
-                "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/cl$cleanVersion.exe#/dl.7z"
+                "url": "https://ss1.xrea.com/pyonkichi.g1.xrea.com/archives/CLaunch_$version_x86.zip"
             }
         }
     }

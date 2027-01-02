@@ -1,6 +1,6 @@
 {
   "version": "2024.04.17.4c28f11",
-  "description": "Plum (Rime 配置工具)",
+  "description": "Plum - Rime input method configuration manager.",
   "homepage": "https://github.com/rime/plum",
   "license": "LGPL-3.0-or-later",
   "url": "https://github.com/rime/plum/archive/4c28f11f451facef809b380502874a48ba964ddb.zip",

@@ -3,7 +3,7 @@
     "description": "Windows Update Mini Tool is a tool to manage updates of Microsoft products on the Windows operating system",
     "homepage": "https://github.com/sergiye/winUpdateMiniTool",
     "license": {
-        "identifier": "GPL-3.0 license",
+        "identifier": "GPL-3.0-only",
         "url": "https://github.com/sergiye/winUpdateMiniTool#GPL-3.0-1-ov-file"
     },
     "architecture": {
@@ -23,7 +23,7 @@
     "pre_install": "if (!(Test-Path \"$dir\\winUpdateMiniTool.ini\")) { New-Item \"$dir\\winUpdateMiniTool.ini\" -ItemType File | Out-Null }",
     "checkver": {
         "url": "https://api.github.com/repos/sergiye/winUpdateMiniTool/releases",
-        "jp": "$[0].assets[*].browser_download_url",
+        "jsonpath": "$[0].assets[*].browser_download_url",
         "regex": "/releases/download/([\\d.]+)"
     },
     "autoupdate": {

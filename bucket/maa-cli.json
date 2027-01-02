@@ -1,18 +1,16 @@
 {
-    "version": "0.5.9",
-    "description": "MAA命令行工具 | A simple CLI for MAA.",
+    "version": "0.7.9",
+    "description": "MAA command-line interface | A simple CLI for MAA (MaaAssistantArknights).",
     "homepage": "https://github.com/MaaAssistantArknights/maa-cli",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.5.9/maa_cli-x86_64-pc-windows-msvc.zip",
-            "extract_dir": "maa_cli-x86_64-pc-windows-msvc",
-            "hash": "df1be3fbe297988f4fb27d1253c650e09beb0b1b330ce587a0bf7e5f7903fbad"
+            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.9/maa_cli-v0.7.9-x86_64-pc-windows-msvc.zip",
+            "hash": "e86fb6a83715f7f8db357b3d5396a5eac77b1f1b175995c42a60cf0684a1cd57"
         },
         "arm64": {
-            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.5.9/maa_cli-aarch64-pc-windows-msvc.zip",
-            "extract_dir": "maa_cli-aarch64-pc-windows-msvc",
-            "hash": "0839ec03b0baff11142a9653af3dcbc58a4f4b28b9071e55f9f4d2cf9e7eac45"
+            "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.9/maa_cli-v0.7.9-aarch64-pc-windows-msvc.zip",
+            "hash": "518deb709de9165ddbea70bbd2870c4bc8ccc6a7c057f7d6bde81870d0adf394"
         }
     },
     "bin": "maa.exe",
@@ -20,14 +18,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v$version/maa_cli-x86_64-pc-windows-msvc.zip"
+                "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v$version/maa_cli-v$version-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v$version/maa_cli-aarch64-pc-windows-msvc.zip"
+                "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v$version/maa_cli-v$version-aarch64-pc-windows-msvc.zip"
             }
-        },
-        "hash": {
-            "url": "$url.sha256"
         }
     }
 }
